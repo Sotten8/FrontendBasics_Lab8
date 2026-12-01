@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <title>Олексійчук С. Ю. ІМ-43 Лабораторна №8 Варіант №52 (макет №22)</title>
+</head>
+
+<body>
+  <header class="header" id="home">
+    <div class="top-bar">
+      <div class="container">
+        <ul class="contacts">
+          <li><span>Phone no:</span> +00 1234 567</li>
+          <li><span>or email us:</span> emailsample@email.com</li>
+        </ul>
+        <ul class="socials">
+          <li><a href="https://www.facebook.com/" target="_blank"><img
+                src="https://api.iconify.design/fa/facebook.svg?color=white" alt="Facebook"></a></li>
+          <li><a href="https://x.com/" target="_blank"><img src="https://api.iconify.design/fa/twitter.svg?color=white"
+                alt="Twitter"></a></li>
+          <li><a href="https://www.instagram.com/" target="_blank"><img
+                src="https://api.iconify.design/fa/instagram.svg?color=white" alt="Instagram"></a></li>
+          <li><a href="https://dribbble.com/" target="_blank"><img
+                src="https://api.iconify.design/fa/dribbble.svg?color=white" alt="Dribbble"></a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="navbar">
+      <div class="container">
+        <a class="logo" href="#home">Cleaning<span>Company</span></a>
+        <input class="menu-toggle" type="checkbox" id="menu-toggle">
+        <label class="menu-button" for="menu-toggle">&#9776; Menu</label>
+        <nav onclick="document.getElementById('menu-toggle').checked = false">
+          <ul class="menu">
+            <li><a class="active" href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#blog">Blog</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="slide slide-2"></div>
+      <div class="slide slide-3"></div>
+      <div class="container">
+        <p class="hero-subtitle">Leave the house cleaning chores to us</p>
+        <h1>Let us do the dirty work, so you don't have to</h1>
+        <a class="button" href="#about">Learn more</a>
+      </div>
+    </section>
+
+    <div class="appointment container">
+      <form action="#appointment" autocomplete="off">
+        <div class="fields">
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your Name" pattern=".*\S.*" required>
+            <span class="error">Enter your name</span>
+          </div>
+          <div class="field">
+            <label for="phone">Phone number</label>
+            <input type="tel" id="phone" name="phone" placeholder="Phone number" pattern="\+?([\(\)\- ]*[0-9]){7,15}"
+              required>
+            <span class="error">Enter a valid phone number</span>
+          </div>
+          <div class="field">
+            <label for="service">Select Services</label>
+            <select id="service" name="service" required>
+              <option value="" selected disabled hidden>Select Services</option>
+              <option>Office Cleaning</option>
+              <option>Pool Cleaning</option>
+              <option>Carpet Cleaning</option>
+              <option>Kitchen Cleaning</option>
+              <option>Garden Cleaning</option>
+              <option>Window Cleaning</option>
+            </select>
+            <span class="error">Select a service</span>
+          </div>
+          <div class="field">
+            <label for="cleaner">Name</label>
+            <select id="cleaner" name="cleaner" required>
+              <option value="" selected disabled hidden>Select Cleaners</option>
+              <option>Lloyd Wilson</option>
+              <option>Adam Brown</option>
+              <option>Kevin Lee</option>
+            </select>
+            <span class="error">Select a cleaner</span>
+          </div>
+        </div>
+        <button type="submit">Make an appointment</button>
+      </form>
+    </div>
+
+    <section class="about container" id="about">
+      <div class="about-photo reveal">
+        <img src="https://images.pexels.com/photos/3867613/pexels-photo-3867613.jpeg?w=1260"
+          alt="Cleaner vacuuming a carpet in a bright room">
+        <div class="hours">
+          <div class="hours-info">
+            <h2>Business Hours</h2>
+            <h3>Opening Days:</h3>
+            <ul>
+              <li><span>Monday – Friday:</span> 9am to 20 pm</li>
+              <li><span>Saturday :</span> 9am to 17 pm</li>
+            </ul>
+            <h3>Vacations:</h3>
+            <ul>
+              <li>All Sunday Days</li>
+              <li>All Official Holidays</li>
+            </ul>
+          </div>
+          <div class="hours-emergency">
+            <h3>For emergency cases</h3>
+            <p>(+01) 123 456 7890</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <div class="about-text reveal">
+          <p class="label">Welcome to cleaning company</p>
+          <h2 class="title">Let's make you fresher than ever</h2>
+          <p>Far far away, behind the word mountains, far from the countries Vokalia and Consonantia, there live the
+            blind texts. Separated they live in Bookmarksgrove right at the coast of the Semantics, a large language
+            ocean. A small river named Duden flows by their place and supplies it with the necessary regelialia. It is
+            a paradisematic country, in which roasted parts of sentences fly into your mouth.</p>
+        </div>
+        <ul class="counters reveal">
+          <li><strong data-number="45">45</strong><span>Years of experienced</span></li>
+          <li><strong data-number="2342">2,342</strong><span>Happy customers</span></li>
+          <li><strong data-number="30">30</strong><span>Building cleaned</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="services container" id="services">
+      <p class="label reveal">Services</p>
+      <h2 class="title reveal">How Do We Work?</h2>
+      <div class="services-list">
+        <article class="service reveal">
+          <div class="service-icon">
+            <img src="https://api.iconify.design/hugeicons/computer-desk-01.svg?color=%23f3e53e" alt="">
+          </div>
+          <div>
+            <h3>Office Cleaning</h3>
+            <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.</p>
+            <a href="#all-services">Read more</a>
+          </div>
+        </article>
+        <article class="service reveal">
+          <div class="service-icon">
+            <img src="https://api.iconify.design/hugeicons/pool.svg?color=%23f3e53e" alt="">
+          </div>
+          <div>
+            <h3>Pool Cleaning</h3>
+            <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.</p>
+            <a href="#all-services">Read more</a>
+          </div>
+        </article>
+        <article class="service reveal">
+          <div class="service-icon">
+            <img src="https://api.iconify.design/ph/rug.svg?color=%23f3e53e" alt="">
+          </div>
+          <div>
+            <h3>Carpet Cleaning</h3>
+            <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.</p>
+            <a href="#all-services">Read more</a>
+          </div>
+        </article>
+        <article class="service reveal">
+          <div class="service-icon">
+            <img src="https://api.iconify.design/hugeicons/oven.svg?color=%23f3e53e" alt="">
+          </div>
+          <div>
+            <h3>Kitchen Cleaning</h3>
+            <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.</p>
+            <a href="#all-services">Read more</a>
+          </div>
+        </article>
+        <article class="service reveal">
+          <div class="service-icon">
+            <img src="https://api.iconify.design/hugeicons/trees.svg?color=%23f3e53e" alt="">
+          </div>
+          <div>
+            <h3>Garden Cleaning</h3>
+            <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.</p>
+            <a href="#all-services">Read more</a>
+          </div>
+        </article>
+        <article class="service reveal">
+          <div class="service-icon">
+            <img src="https://api.iconify.design/iconoir/balcony.svg?color=%23f3e53e" alt="">
+          </div>
+          <div>
+            <h3>Window Cleaning</h3>
+            <p>Even the all-powerful Pointing has no control about the blind texts it is an almost unorthographic.</p>
+            <a href="#all-services">Read more</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="team container">
+      <div class="team-text reveal">
+        <p class="label">Team &amp; Staff</p>
+        <h2 class="title">Our Team</h2>
+        <p>A small river named Duden flows by their place and supplies it with the necessary regelialia. It is a
+          paradisematic country</p>
+        <a class="button button-yellow" href="#team">View all staff</a>
+      </div>
+
+      <article class="member reveal">
+        <img src="https://images.pexels.com/photos/33393733/pexels-photo-33393733.jpeg?w=500" alt="Lloyd Wilson">
+        <h3>Lloyd Wilson</h3>
+        <p>Office Cleaner</p>
+        <ul class="socials">
+          <li><a href="https://x.com/" target="_blank"><img
+                src="https://api.iconify.design/fa/twitter.svg?color=%232b98ee" alt="Twitter"></a></li>
+          <li><a href="https://www.facebook.com/" target="_blank"><img
+                src="https://api.iconify.design/fa/facebook.svg?color=%232b98ee" alt="Facebook"></a></li>
+          <li><a href="https://www.google.com/" target="_blank"><img
+                src="https://api.iconify.design/fa/google.svg?color=%232b98ee" alt="Google"></a></li>
+          <li><a href="https://www.instagram.com/" target="_blank"><img
+                src="https://api.iconify.design/fa/instagram.svg?color=%232b98ee" alt="Instagram"></a></li>
+        </ul>
+      </article>
+
+      <article class="member reveal">
+        <img src="https://images.pexels.com/photos/2505053/pexels-photo-2505053.jpeg?w=500" alt="Adam Brown">
+        <h3>Adam Brown</h3>
+        <p>Office Cleaner</p>
+        <ul class="socials">
+          <li><a href="https://x.com/" target="_blank"><img
+                src="https://api.iconify.design/fa/twitter.svg?color=%232b98ee" alt="Twitter"></a></li>
+          <li><a href="https://www.facebook.com/" target="_blank"><img
+                src="https://api.iconify.design/fa/facebook.svg?color=%232b98ee" alt="Facebook"></a></li>
+          <li><a href="https://www.google.com/" target="_blank"><img
+                src="https://api.iconify.design/fa/google.svg?color=%232b98ee" alt="Google"></a></li>
+          <li><a href="https://www.instagram.com/" target="_blank"><img
+                src="https://api.iconify.design/fa/instagram.svg?color=%232b98ee" alt="Instagram"></a></li>
+        </ul>
+      </article>
+
+      <article class="member reveal">
+        <img src="https://images.pexels.com/photos/32844861/pexels-photo-32844861.jpeg?w=500" alt="Kevin Lee">
+        <h3>Kevin Lee</h3>
+        <p>Office Cleaner</p>
+        <ul class="socials">
+          <li><a href="https://x.com/" target="_blank"><img
+                src="https://api.iconify.design/fa/twitter.svg?color=%232b98ee" alt="Twitter"></a></li>
+          <li><a href="https://www.facebook.com/" target="_blank"><img
+                src="https://api.iconify.design/fa/facebook.svg?color=%232b98ee" alt="Facebook"></a></li>
+          <li><a href="https://www.google.com/" target="_blank"><img
+                src="https://api.iconify.design/fa/google.svg?color=%232b98ee" alt="Google"></a></li>
+          <li><a href="https://www.instagram.com/" target="_blank"><img
+                src="https://api.iconify.design/fa/instagram.svg?color=%232b98ee" alt="Instagram"></a></li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="page" id="all-services">
+      <div class="hero hero-small">
+        <div class="container">
+          <h2>Services</h2>
+        </div>
+      </div>
+      <div class="page-text container">
+        <p class="label">Services</p>
+        <h3 class="title">Coming Soon</h3>
+        <p>This page is under construction.</p>
+        <a class="button" href="#home">Back to home</a>
+      </div>
+    </section>
+
+    <section class="page" id="portfolio">
+      <div class="hero hero-small">
+        <div class="container">
+          <h2>Portfolio</h2>
+        </div>
+      </div>
+      <div class="page-text container">
+        <p class="label">Portfolio</p>
+        <h3 class="title">Coming Soon</h3>
+        <p>This page is under construction.</p>
+        <a class="button" href="#home">Back to home</a>
+      </div>
+    </section>
+
+    <section class="page" id="pricing">
+      <div class="hero hero-small">
+        <div class="container">
+          <h2>Pricing</h2>
+        </div>
+      </div>
+      <div class="page-text container">
+        <p class="label">Pricing</p>
+        <h3 class="title">Coming Soon</h3>
+        <p>This page is under construction.</p>
+        <a class="button" href="#home">Back to home</a>
+      </div>
+    </section>
+
+    <section class="page" id="blog">
+      <div class="hero hero-small">
+        <div class="container">
+          <h2>Blog</h2>
+        </div>
+      </div>
+      <div class="page-text container">
+        <p class="label">Blog</p>
+        <h3 class="title">Coming Soon</h3>
+        <p>This page is under construction.</p>
+        <a class="button" href="#home">Back to home</a>
+      </div>
+    </section>
+
+    <section class="page" id="contact">
+      <div class="hero hero-small">
+        <div class="container">
+          <h2>Contact</h2>
+        </div>
+      </div>
+      <div class="page-text container">
+        <p class="label">Contact</p>
+        <h3 class="title">Coming Soon</h3>
+        <p>This page is under construction.</p>
+        <a class="button" href="#home">Back to home</a>
+      </div>
+    </section>
+
+    <section class="page" id="team">
+      <div class="hero hero-small">
+        <div class="container">
+          <h2>Our Team</h2>
+        </div>
+      </div>
+      <div class="page-text container">
+        <p class="label">Our Team</p>
+        <h3 class="title">Coming Soon</h3>
+        <p>This page is under construction.</p>
+        <a class="button" href="#home">Back to home</a>
+      </div>
+    </section>
+
+    <section class="page" id="appointment">
+      <div class="hero hero-small">
+        <div class="container">
+          <h2>Make an Appointment</h2>
+        </div>
+      </div>
+      <div class="page-text container">
+        <p class="label">Make an Appointment</p>
+        <h3 class="title">Thank You!</h3>
+        <p>Your appointment request is complete. We will contact you soon.</p>
+        <a class="button" href="#home">Back to home</a>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const countUp = (element) => {
+      const number = Number(element.dataset.number);
+      let start;
+
+      const step = (time) => {
+        start = start || time;
+        const progress = Math.min(Math.max(time - start - 400, 0) / 2000, 1);
+        element.textContent = Math.round(number * (1 - (1 - progress) ** 3)).toLocaleString('en-US');
+
+        if (progress < 1) {
+          requestAnimationFrame(step);
+        }
+      };
+
+      requestAnimationFrame(step);
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+
+          if (matchMedia('(prefers-reduced-motion: no-preference)').matches) {
+            entry.target.querySelectorAll('[data-number]').forEach(countUp);
+          }
+        }
+      });
+    }, { threshold: 0.15 });
+
+    document.querySelectorAll('.reveal').forEach((element) => observer.observe(element));
+
+    const form = document.querySelector('form');
+
+    form.addEventListener('invalid', (event) => {
+      event.preventDefault();
+      form.querySelector('.field :invalid').focus();
+    }, true);
+  </script>
+</body>
+
+</html>
