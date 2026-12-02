@@ -394,12 +394,40 @@
 
     document.querySelectorAll('.reveal').forEach((element) => observer.observe(element));
 
+    const navbar = document.querySelector('.navbar');
+
+    new IntersectionObserver(([entry]) => {
+      navbar.classList.toggle('stuck', !entry.isIntersecting);
+    }).observe(document.querySelector('.top-bar'));
+
     const form = document.querySelector('form');
 
     form.addEventListener('invalid', (event) => {
       event.preventDefault();
       form.querySelector('.field :invalid').focus();
     }, true);
+
+    const links = document.querySelectorAll('.menu a');
+
+    const markSection = () => {
+      let current = '#home';
+
+      ['#about', '#services', '#team'].forEach((id) => {
+        if (document.querySelector(id).getBoundingClientRect().top < 150) {
+          current = id;
+        }
+      });
+
+      if (innerHeight + scrollY >= document.documentElement.scrollHeight - 2) {
+        current = location.hash === '#team' ? '#team' : '#contact';
+      }
+
+      links.forEach((link) => link.classList.toggle('active', link.hash === current));
+    };
+
+    addEventListener('scroll', markSection);
+    addEventListener('hashchange', markSection);
+    markSection();
   </script>
 </body>
 
