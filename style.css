@@ -4,6 +4,7 @@
   --yellow: #f3e53e;
   --white: #ffffff;
   --black: #000000;
+  --black-soft: #121212;
   --dark: #2b2a33;
   --gray: #808080;
   --line: #e6e6e6;
@@ -190,10 +191,9 @@ img {
 
 body:not(:has(.page:target)) .menu .active,
 body:has(#all-services:target) .menu [href='#services'],
-body:has(#portfolio:target) .menu [href='#portfolio'],
+body:has(#all-staff:target) .menu [href='#team'],
 body:has(#pricing:target) .menu [href='#pricing'],
-body:has(#blog:target) .menu [href='#blog'],
-body:has(#contact:target) .menu [href='#contact'] {
+body:has(#blog:target) .menu [href='#blog'] {
   border-color: var(--yellow);
   color: var(--yellow);
 }
@@ -600,12 +600,13 @@ body:has(#contact:target) .menu [href='#contact'] {
 }
 
 .team {
+  scroll-margin-top: -100px;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 28px;
   align-items: start;
   padding-top: 140px;
-  padding-bottom: 35px;
+  padding-bottom: 90px;
 }
 
 .team-text p:not(.label) {
@@ -670,6 +671,62 @@ body:has(#contact:target) .menu [href='#contact'] {
 .member .socials img {
   width: 12px;
   height: 12px;
+}
+
+.footer {
+  padding: 60px 0 30px;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.6);
+  background-color: var(--black-soft);
+}
+
+.footer h2 {
+  margin-bottom: 22px;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+  color: var(--white);
+}
+
+.footer h2::after {
+  content: '';
+  display: block;
+  width: 34px;
+  height: 4px;
+  margin: 5px auto 0;
+  background-color: var(--yellow);
+}
+
+.footer .contacts {
+  justify-content: center;
+  column-gap: 30px;
+  margin-top: 14px;
+  color: var(--white);
+}
+
+.footer .socials {
+  justify-content: center;
+  gap: 14px;
+  margin: 25px 0 35px;
+}
+
+.footer .socials a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: var(--blue-dark);
+}
+
+.footer .socials img {
+  width: 16px;
+  height: 16px;
+}
+
+.copyright {
+  font-size: 13px;
 }
 
 .page {
@@ -790,7 +847,8 @@ main:has(.page:target) > :not(.page) {
     color: var(--yellow);
   }
 
-  .top-bar .socials a:hover {
+  .top-bar .socials a:hover,
+  .footer .socials a:hover {
     opacity: 0.7;
   }
 
@@ -848,6 +906,7 @@ main:has(.page:target) > :not(.page) {
   .team {
     grid-template-columns: repeat(3, 1fr);
     gap: 28px 15px;
+    scroll-margin-top: -60px;
     padding-top: 100px;
   }
 
@@ -960,7 +1019,9 @@ main:has(.page:target) > :not(.page) {
   }
 
   .team {
+    scroll-margin-top: -30px;
     padding-top: 70px;
+    padding-bottom: 70px;
   }
 
   .member .socials {
