@@ -407,6 +407,12 @@
       form.querySelector('.field :invalid').focus();
     }, true);
 
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      form.reset();
+      location.hash = 'appointment';
+    });
+
     const links = document.querySelectorAll('.menu a');
 
     const markSection = () => {
